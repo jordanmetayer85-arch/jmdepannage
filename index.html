@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JM Dépannage Informatique</title>
+<meta name="claude:search" content="Site vitrine d'un dépanneur informatique à domicile : services, tarifs, zone d'intervention, déroulé d'une intervention et contact. Page bleu marine et jaune avec une illustration d'ordinateur réparé. Aussi : page d'accueil d'artisan, site de petite entreprise, carte de visite en ligne.">
+<meta name="description" content="Dépannage informatique à domicile à Guern, Pontivy, Baud et alentours : PC lent, virus, Windows, imprimante, box, cours. Devis gratuit. 06 70 27 98 24.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: chaleureux, rassurant, simple — un artisan de village qui parle aux seniors.
+   IDEA: la carte de visite et l'utilitaire du dépanneur : bleu marine du logo, jaune « réparé ».
+   PICTURE: un ordinateur de bureau sur une table, écran qui affiche une coche, clé à molette.
+   COLOUR/TYPE: marine #0f3d6e dominant, ciel #e8f1fb, jaune #f5b301 accent ; Nunito Sans.
+   LAYOUT: bandeau marine plein écran, services en grille, étapes, zone, contact, mentions. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1626);--ink:light-dark(#14202e,#e8eef6);--soft:light-dark(#4a5a6c,#a9b8c9);--navy:#0f3d6e;--sky:light-dark(#e8f1fb,#13243a);--line:light-dark(#d6e2f0,#24384f);--sun:#f5b301;--card:light-dark(#ffffff,#102036)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,4vw,40px);font-weight:800;margin-bottom:10px}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+.lead{color:var(--soft);max-width:62ch;margin:0 0 26px}
+a{color:inherit}html{scroll-behavior:smooth;scroll-padding-top:72px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:800;text-decoration:none;font-size:17px}
+.btn.y{background:var(--sun);color:#14202e}.btn.o{border:2px solid currentColor}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:light-dark(#ffffffee,#0b1626ee);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:8px max(5vw,16px);flex-wrap:wrap}
+.top img{height:44px;width:auto;display:block}
+.top nav{display:flex;gap:18px;flex-wrap:wrap;font-weight:600;font-size:15px}.top nav a{text-decoration:none;padding:10px 0}
+.top .tel{font-weight:800;text-decoration:none;color:var(--navy)}:root[data-theme=dark] .top .tel{color:var(--sun)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .top .tel{color:var(--sun)}}
+@media(max-width:700px){.top nav{display:none}}
+</style>
+<header class="top"><div class="wrap">
+  <a href="#accueil" aria-label="Accueil"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAC5CAYAAAC4J45vAABOHElEQVR42u2deZwdVZn3v885Vff23llIQgiEsO8gO4SEiICCGyASBbcZF1wgQYbXYUbHwfgOvjqOCgmLMDrjuAAG11FxAYFADIsGkE3WbBBCyNr7XarO8/5xu7P27b63u5N0kuf7+ZQIt2/VqVOnqn73WcEwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDGMHIMNtQM1TPj1SXXygIuMlhH1V2RMYgTDCCc4u2dCiSh5kHYT14t0yVV4NQZe3+9ZFzPufnM2QYRiGYZgA3CY0nH7FYYK8VTSdhsoJgo7HR5EMP326GwjCgGroAF0MPITqfWnR3dvxyOyVNjuGYRiGYQJwUIw869LmYr7mvU7kYgIni/cNJQUSQBVQuzo7bFUIIIg4VBUNyQrE/VFUv9cyf+R9MCvYJBmGYRiGCcDKOeXK2hFR8nEVuQznD9lc9BnDc5W4khgMSQD5I5r+e8v8G+6xiTEMwzAME4D90nTazLPFyZdx/pSS6DND0k63XJyHNElU9Aeiyb+1zL95kc2LYRiGYZgA3IpRJ81oSjNci7hP4VxESG3mdwEhqGm6Agmfa31wzo9sTgzDMAzDBOAG6k+deaT3cot4PxlNzdW7i7mGQQmBGxq6uq5esfDWTpsUwzAMwxj++G2584bJl0/1kfu5eH8EIbHZ3uVQQHA+OqkQuaPj/Y65u7B0oYlAwzAMw9hdBWDj5M+83fvoDnFuT3P57uo6MCA+OkSCn+z2PuH3ySt/brNJMQzDMAx2LxdwyfLnf4G4USb+dqPF5CNCmswTJ+e3zLt+vc2IYRiGYbB7WADrT/vsEd7zC3F+nIk/dkdL4CQN6SH5w0/+BS89agvAMAzDMHZ1Adg87YoRTsNPnY8PNfG3+4pA5+LD4pxK4ZVH7rUJMQzDMIxdWgBe47L7dM0WH7/LEj6swbCITK7Z5+Sn86888pxNiGEYhmEML9xQ7ajhtHXniXMfN/FngIJIpI5v1p88c5zNh2EYhmHsggKwedoVI5zj33Zga2FjWLqCo0k+o1fbZBiGYRjGrmgBTMMnxUWHoxb3Z2yqAVNALq0//bKjbDYMwzAMYxcSgM1TPj1SkU9aX1+jN1ewuKg+Cu4zNheGYRiGsQsJQA3ufc5H+5kANHpfICkK72+e8tn9bTIMwzAMY1cQgMdfGot3f6dYf1+jfEaw8/EIlfR9NhmGYRiGsQsIwKaGumMUd6zV/DP6dgQronIhh1+TsdkwDMMwjJ1cAGpIL3DO20vd6JsQQOTopuY3jrHJMAzDMIwdTzTwr17kReXN5v41KkwGiYP3U4A/23yUp27qZ8dnQ4hx0YYbq4susvgo48KqVfNuardZMgzDMHaYABw5dZ+9Ui0ebskfRqWIyFTgWzYTlO+jTfhDcNTCxoLqGWJBdVWB+K2ACUDDMAyDHeYCTrV4hDg3AjULoEEFuSABUTlq9OTPNdps9I6X8HHn470QGbnp5lw0QtHrWuZdv8RmyTAMw9jBMYBuP8TbDBpVtIfT8Ynv2sPmYmvqpn1mT9CLNaSgunETT0iTX7X60bfaLBmGYRg7XgBKOMgavxnV6D+QulRlok3G1vjEv198PG6zkApxaEhWqeMq5s2yJtuGYRjGjheAiuxp02dUZwF04pRxNhdsWU+zToSPbRVPK4Jo+ELbA7NftEkyDMMwhoUAFNVmywA2qswCQaDBJmJzmuvic8VFR24qAMVFaJr+smX8yv+yGTIMwzAYNmVghDqbPqM6/ecIQr3NBJt101F1V7goQoNsEMqaFt8g6FXceadVWTcMwzCGjwAUiG36jOrXjUQ2CxsZnW2uKdJ1R5rkfkYQ7Tave6fusdYFs1+2GTIMwzCGWSFowzAGy5oFX28DbrKZMAzDMNhZWsEZhmEYhmEYmAXQMHYkTZNnHODj6KA0raJqijiVQF5d2qmpb3ExK1vmXb9+sGNpmHb5oTHxpKrGUik+IqTFtvYzRz/ErFkbs0fOmZFtbtep6iUirdo/H0KQTrysiTM1r62752stQzXc5tNnHKsSjaOfufA+oqhhafsD1/9toMdqPH3mQZH4A8rOu48gFNe2PnjDo0O6bw+SatLi2+Yz739ym31vymUHRz6zf59jKqRrWh+aXXWrxD737UFSKbY06Hx+Nyc/kPkcNW3G3kp0ZL/r2EeEJG1v/9PsP8G2yxDcY+pnxychPSF4OQ7VCQIjFKkR6AroaqfykgZ9JgrRM2sf/tbygRxj3NlX1ee68qcO6D6q8P5NyD/ROe+m1+2pbZgANIyhwMkH1UVfkurrWiLBpXjt1KDrmqbOfAzlbnzyh9Z5N700oKEE+ZTG8RXbpF6mOJzI89y/5E3ABrFR2xpGq/e/Fomy+OrfwZ4UDdqR5rrWNk2d+bQ67hb8r1rnfeulAY/17Kvq6Sre6SJ/gPZTO15dhCvmFzDtmmkDrX3oAn+vcfTP0lcEM66r+fQZp7U8MOfxqnbe175FUCl21XTUHZKDVzY/ov+Euuj/9DUmjaR95OmXTV73wI1PVafb3aXqoqvKjomkvba145AueG0g85mkfMnF0cekkjXpkq6myTOOal0wZ2jjV0+5snZEnLxVkUuKqtPwfpwTV7qUbPgHfpNFkIZ0TdPUKx5R1dvbunI/Y+GtnZUerrOjY2/x8W9E4sxA7qP+F2lEFIqXALfbQ9swF7BhDAmaEFKq3lRBxItIo4if6Fx0vvjoRkK8sGnqzJ82nTbz7IG8Owc0lorHTGGrd7CPFcgPeJ+AOKkX5/YR5891RN8kpH9pOn3m1xuOv3RAXVzq84WTEPbTtNDv8TUtABw3knWHbrs1kCAuqiXwNY6/NB7SfSt5cZH2Iu8qGJNvSIP7KhddVFWLpf72LZAXHw1IxTRPu2IEwlmaFvtfO2kR5+JahHOG8o5umDrjvOY4zFPxvxAXTcfJODSgISm7oQGcjBbn3+68/0FzXe39DVNnnFf5m9EP7j6q6P4Vy/A3TAAaxrApVq1Kz8uFkCBCk7joPeLkt01Tr/hB7eTL9toNGjeXXqA9wkSkWST6P66u5v6myZedULVVMXCeuMhVemzno5o08M5teoohARed3Vhb88FhM+8lYfr2xhXjLx42QwrpaSJu362KlPdd7+k9cM2g3y2jJ3+usXHKjJu9uJ/j3Ikb7stKx6IKISmtY+dO9OJ/3jhlxpxxZ19lpagMwwSgYVT4EgHvvP9gHEV3D0QE7QpzIC46Ah/9fOTplx1FNe5f4VytQkAoiqhewLRrtnGIiiIwa7iJekH/b/1bZg6Ljjmi7nypoue7agrCKY2T1x80mOM2T/n0yMTnf+yizKdQpMc6PXAlm4KqOB9fnssV72w65cpR9nAzTAAahlGZLEkTRPzh4qNfNUz57Gm73RSU3JR7p8F9v9IXaHNH4SQROagqC1IIIPKm5rD66G17SQPOx/tknPvX4bPMUlyUmeQK+i87eijNx1wxAuHsasQ7qjgX1TkX3jHQ4446aUZTkPg28fG5pMUhzCfp/iHj43OJ0x9y/KXWzMAwAWgYuxXie9kciFQkghC3p5Pw44ZTLz900K3xXDTgDagZ2F3vER9vvvXsU1y/5++izJuIks9X9Mr1nC8SSflkjDKWORdlAv48trlxMwFxH22ePOOMYaMBQ4IT/4mR02ZO2aF6v0n6cf9KWQuuKu8ZoAVXkgzXex+fo2mx/3YE4ja/J5zv9z7WtIjz8bnNtTWDE/7OD+7+FfX2MDawLGDD2E7ONUIXmrwIolu8SmoVHS/iG0VcyZWlWt5K46IJ+OKN+0675h1L583KDUT8qYblmoafIgMwcYhIgNdoz6ZVHzckP1SVjWVWnIqoNKpyEOgp4qO9CKGs5UVL7riPNU/75A0t825ZUu5Q446+qj5H8ZxeLUgioLpOoU4gW8YN/O4Dz5nxlZcGWL6kYve28zEavjb++EvfvKKKTNFtOyaXDan++96nXHnmqw9/q2vHuH/TC8TF9Hb9VDUHmhPnRmx1n4SAiJwwUlsPWwdVZTQ3nT7jIsF/RPsrOeMiSJNUVZ9VCc8LrFK0BuUgRI4SFzXTxz2spbCOK5qnfnZuy4PXPTag+zdNfq7CEnQAhpQQRESes2eyYQLQMLbLG82B6gutbuQJW5YYGX/8pXXt9TUTUN0fTd4OfAgXjeyO/+v1BSI+fsu6ZM1HgFsGNpbwYuuf5lyxvUUwuB+2zr/+9719Wn/yzHGO9Aon8o8l06iWc52O0FQuAL5V7ki5EYWTUHdgrxakksj+tagehvMnbPU3IUVEjlzZpscCD29bU1eK+PjEzjq9DPj6sFirpTGd2iLFTwLXbe/DN0+7YoSm4Swtc+0gPE/QxxD392i6tQXXR9k0Lb6bKgRg44mXjZbAv+FEIJQVXiBoKP5QhZvbXOtjW9ZcbJp25YGkyUdxfBZxtb2uP1XERzUhFK8EPjSQ+8hJet36B296wB6sBuYCNoydhLFHbKVqViy8tbPtgdkvtj54/e9bHpx9Rao6hZD+Dhf1GUMmjs+NPOvS5gGGJLk+/KDbTlsQyrqOOx6ZvbJt/uzPo+H/4Vx/UZFn9TV+7TP7V0C5C9E/Sxm3s7gocqLns12Mbing/qlxymUHM2xyb1Ic7vPNUz67/w7J/nV+Ym/iqXS99DFBftVnIg+cV1WZnaz/sPj4oK0F5aZWY3Ia9DOtD875UNuDcxZsKf4AWud966WW+bM/HwLTVWkt5xIuWfl514hTP7PvwK6Py9jD1DABOAxJg1S1hQqdcEGr33dfm+o2KWYypGNMg+xai+ONZ/o9ofb5c57NuOJFpMkfcL6swkHiA9Jc5u272v3TUpP/D02TJeViAkuWITlszLTP9F5S4+wP1otyrvb6Mhc0TQpK9Jgifyr/gg0g7l1M+0gNQ24F7cUi5KJRgvsK6PZf8CLl3NNjkOTa7f1DoZT966Tc8wVYWND0EU2Tzl7HHtJSIk9tTWWJPNOuqRHhI9rXA1EcIYQvts6//uZKdtk2f/avVdNZJcEqW28l739zGrkzMAzMBbxLIAJjG4t4pxUJLBHoKjpac77Pp6wqNNUE6jLpkAg3EVjXGVFIZUif7l5gTFMRJzrocYpAMRXWd0bbrrfTMGXVvJvam6Z95jIJPIzI6F4nUwREprOrVfS/59YWpsyYJ+Im9Z4FqiC6R9ExGmhnq+zfkSfhy7l/BVF9pbWrfXFDfa0nTXLipGar+S2JzENGhBEnrYcHqli02teCDqovOXQiSGYrt75zFzRPveI9LQ/y0+35wNIQXhTYD5Fo66Sj6KLGyVfc3rbg+v9le7l/Q3hr2ezfkAQNLOxacONr8ZQZzyHuuN6sduKiWNPiecDC/o7ZENafJMhRZa1/zqNpuqBtr9dnV/WCq8l/N+TlM4js33syi8epOxX4nskBwwTgTk5QaIgDP/3ES+w1sgCVWK+iwC8fG8VnfzKRuI+2P7nE8c/TVvDR09+A4hAYT6PA7Hv25Ov3jKc2DkNy/vlEOP3ANr73kUX4oZCVXnlueS0XfudA8ongZPe6QVrn3fRS09QZ33cSXama9O4GhlPrT71qbMdD33hjFzv9RX2ZmQXJaiKjgaVbfSyc75x32ksMpYhDSR9j4a3F9ouuebnp9bUvgzuit3hDcd6HtPgeqhGAfWoth4R0voocJM6ftlV9OXEOTa5tnvLpe1vm37xu++g/h5I+iMhaxJ+8lQgS8c6nXxl5/KXz1i28tYXt4P51Ek0sG7sZwmtOkudLtlR5SJDjtNcfzIrCuzlnxrX99SH2qm8XH/W6XjZYaIVvcuedhWrOZd09t7Y0nHr5OyX2I0l7O58UdbIewzAByC5jARzXVGRsc4UCMA6MqE0rSs5rqkkZO6IAhaEQgMoFx6znxgfGdZc+GwoBLLz9yBbG75EfGpHqlTWtEbIb3yQhyM+E5IpeQyZKbspx4guHAW9U6WfTISxyNuSo4PrxPArqpdfsX1cm+3fj3h8C4M5ZBabMeFicO6L3bNOAwNvHnX3VF1be/Y2OCoOzpG/3r4qqfNspp2lvyRcuPiSk/DPwj9svMYcQVG7xjpO3MjSXxnREqOEfgS9sF/evc71m/5bcqelTG8WxzAO9rFy2vIgc0dgpx7XBQ30eUji57K0gDjRd5PPcPZDzaX/ohue2XQ0hwzAByHCMAaRn6/cNX10MYMX77Y+icORenRy+ZxePv1pHZpBNx4NCc03KWYe0QuKGZozCrhcDWLVLve4Z1Y4V4vyEclYRJ3oUMK+aUh+Ca6ifMvPo7r6jFROHVFySX7P24VuWb8vzdiqHlX8pgwYtENjKetLeUDgpooz7t1RGJg1OH94kZ/R+RT9WPs7SHZjryp8K3DME5bwBxtTVxj/v6io+I84dseU4NaQg7rKmyZfNbV1w41+2Q4lxwI2p8cmdhaBXI/6QrcakKSpuZvPkz9zZsuCmJ7bVWEaedXVzmuvqs/iziluwiQXtLyHVVnHS1FuIhLgoklA8nz4EYNMpV45E0wPLxat0l2V6ZO2jc1qHVdtIiQ6qP3XmamIvVWR3i6BJ+9pRL/HsrAKGgSWBsLu2ns3Wppx9WMuQiKwkFY6e0Mkhe3YNjfgzAGg5M9uCyJJyJlpBQHVStV0oQI+N0D9HIflLNRs++nMaZ6/eludce8onJyCcoeVishAQWR1Ts5XV0zvOE+fLpfaihOVO2jfUIZSgD2lI28rOr/MCcuEQ2rhGrLz7Gx2i4VvS6zEVcb4O777K4ddsp0xPHblq3k3tilzXa1a0KuJ9A85/dVu2yEsKXaeJcxP7EO+IhA2JOy0Pjl6K6JP9JAu9k1OurC2riTK5ccCofozhjzHc2iOK3hh5qrp3I+HPXri3ecz6vezJamAWwN1dBArnHt7CdfftWXqmDGJXqQpnH9ZClAlD4/41SsyaFZg6Y5X0UbFZkD0HVJhQJDPAeobxNjvfaR+pyYSa/8C5MeV6sIo4NE2fWrPg622b/vdxZ19Vn8uVd/9KKYbs8ZZ5/7PBcti6YNTipilrn8b5U3tLAlANKJwz8qxLm9fdM8gYOAXQRkBa2rJ3NDUVPisuOnKr45Z6H5/ZPGr9R1rgPzf5ftgmafvQANCaZn/UpLkrxPlDt66NmICP3tYc1nywZdOkBZF0qIYigQvEO9Gy8X/p60F5epObI6jOuM8hU7RcqSQ4dESUnLS+jIVccCPESV3fGWuyuM+BH39pPKK+7pSg1EKV0xFEa+viBRWHGGwcU1x6YEu1CT81ElL7hW5gFsDdnVQ4Zu9ODhvXRXEQzwRVaMimvO3QVrP+sU2K563ry4Wnos0Df/sPYOsr07XfGK8yqu6cGdnG02ac0pQ2/0Scf3858bfx6SG/2fI/tXcUTgL67P2ryBYJHbOCiNxbNhdeA+L8pCRfN2Uo1JZADefMyPDkNzpQ+X993VSKfrFu6mfHb3x/hyLbQAEK1HL8pTELvt6mKl8tKypUUZVr6k+9auwmjTeKQ5X9C1re/SuCwl/b589ZtXmogLtXQ6rlf69ELoi8p4+zj/oSUapKCNJnh5YGaA6EH4v3vxcXVbHFvxcvf+jIJxO3170rsg1+RBgGZgFkZ3QD19SW4vYee6UeBhgHWEyFY/bu4vAJ5v5lmyQW9f0CkoH25d0BrisRd3Xz1BkfKOmOnrosNGqHThQnB+F8pmw2Zk89trS4Ii3Kz+nV/Vs+m1PTJBHvtsroTUJ6TwSfL2dOEXGIFi8EfjN4o7tkRia1Nesg37puxU+aR4+fIc6fspUu1oDz0T5RWvhH4Mpua1WXbpvMiwwN47NAsa1R72huTy/H+xPoZUzi40mewv+hO0lFnOSGYgihqJNdVL73ryA4uG+r3wG5msfT2s6l4vwkem8bh6i+fcy0z3xh1byb2nsR+P3XwXKp69soHitKgZCChuqCnDUkeFV7yhmYBdDYIW7gI1qojcOAU0JTFc4+tIVMNgV7lG2TcM1+Ek/zO8uZiERTxMXvFx+/r7RF03H+XBF/BEimP8ufiEOQr3c8MnvlZh+cfVU9cE7ZYr7iUHipvr3z2S0/yja6x1Tpp/A0b2065cpRQzAHUTHXWXK9P3tnQZEvaQhJb9pTNQVxH2uYMuPwbvHYuS1uMEXipnxraUy/m5MPMKv74L1m14Jc2jjlHw7unptOHYoxeT1fxJdP+E6TVEW3EoDrFn6tBWF+uY4uaADnDsgX/eTe3c6+0Jf7V0Rwoe/7zzAME4DsrG7gN+3TycFjcyQDcAMrUJcJvO2wlh3SxGA3kYCjy9sQBBGtPkNRBHHRgDZVGXhygqZoSDbbNlpO+hYS4mNCmvysZe3IG7f8rL4zOVFEyrp/S8KReSsW3rqVNXXt7+a0gj7Ql4gQ8ROCL755CNRWnIawIYay9cHrf6+EO6S3ji+qOBc1Ovhc97+2b5v1JVGqrfEmXSx+Qwg/LTsmHzU7Sa4qPcRd22CPPvL4q5sF3tqX+xd4sdWNfrL3OXV3le/ioYh4Ede7G9hpmgMt9ukGhjFs00rcvvoHp/MDundRatHIHtQG5gI2QKGuLuGsQ1v56/K6PotR00f279F7d4LFFg89F13kZYWML2tlEUGVV6tP5EgXpSHcCNXF8zlFBP3r9p0EAR8RkuJvfE3tR3srYeFF+3b/alAlzBt//KV1vX3ernqvavhIX5ZHL3Ih8LPBWUCJsqpx1+b2rX/VkL4NcWN6LwsjFzVNu/JaLaZrcbotYgDjbE1d3LHpYR3/4kJyFiKjtrSQqaaocknzyVf8P5GwdrAOzKSuY4qTaN++xHsg/dPe+VZJe7l+7fiFosV1iBvZmzVPNaCi5zRPu2JEy7zr12/u/Wadom2l8yx78Q+o4DRixPcSRaB9u4WFIEmVcXkikCbfTp08R6jGkKIiSM7XdK6xB6thAnDn0mlDUqy53M7PPXw9Nz4wtpQNXMVxkiCceUgrNbVpv9m/2i0YY29+4kqpf3XiaKLiAWVLY2hAkJeqb//Fsrb5c745vM9ewHkIaT6kxVtrfPL5Vfd8bSsr2Lizr6rvyhXO7bP4swYR5Bsdtdmv9e6OkLjP5JFSpu6Z9SfPHLeV+3mQtDx4w+LmqTO+gkTf2lqEKM5F9WlIZiJ62/aa+bYHZr/YPOXyr+EyX2PLmsMlK2BDoHh5muovfaTbrPjzhjZ5wgWtUfJWomwvqyQBpKGsK7dkwd03JOlU4FebfrRes280a7IGkV5LwWhJtB/bU8W717VTiFKy+rSGZM3mY1AQ8ageKL1l3AtoIO9coVjtfSFBb2ubP+dBe0IamAt410eoPr54XaenkFSg5lLHcRM7OWhMjqSKJA4FauLAOYe3VBSaVEyF51bW2JWvyjlXOBVxe5R9uYUkqOPxAd5/skNa5Yjr6WO8yeZKW7drCxehaAdpMjcQ3tL24OyZvQbxd2f/CnJwvzeIc+PF+X1623D9lNJRBR+N83F4y7aYlsZidIumyUPiol7Fp1Od7rzbC90WmcC9U9OavZG0+Gd6cQVrqdPGxd7JOEJIB1P8GfQs7e/aiRtV7tqJc/sAcb+xo71lAz/8rS6QZ/ty/6tywsipn967rID/6/UtLWtHvqu1PpzY2qCbbJxYTNOzEWkpX8dT27LFuKPaeVNncYkGZgFkN7MCVvGzmtdaMsROOXh8P9m5CvX1CWce0sqTr1XuBk5S4dA9uzh2nwrcvw7WtEYsWp3lqH06d4j22Cl/JSkfFVe+NhqaLoly+vxOs4ZDaBHIsUXupaqkInQReD2gL+Lk0eCie9vnfbPfVlrecZ74SDRN+q9XNIiEhVItRrkQuH2o5+XVh7/V1TD58qtF0rsRyW4m+FXB+XGahvPFaRu4Udsj22rlk9/oaD59xtVo+D1IvNkxS66CvVR5F2ib4EYMZExJoes05/y+/Yr3QV471QCiZzee+U+j2/741TVbZIL8CTiv3HGdj0ckRX0v8K2yT9BnZxV4dusPMqfPGIcyovehCyqseqNt5Dp70hlmATT6FH9OqrMAduQdj79aV9lMK5x7RAs1UaDSmJ4kCG85qI36+qT/BBCnvPRGDavaY4Y+jmnXpOG0y98j4t5eLq6t1KZK7h1ebar6jj1UkSuStHh00aXHbLpptu6olqI/smX+yKmt8+f8XesDs2+qRPxx/DV1wDkawnaoYhMQ5M21b/nkhG2x//YFNzyIhv/sNRu21P3h3arbt+RPywNz7iPof/VmmewubH0eMnBrlCjnizjZDr88EIkmuHzHGVt9lvq7NSTFPq+7czPrT/3U2KqPG+QicVHcm3jtvn+fsrZsBmYBNPp1AVf5He+UhxbX876TV/dvcUsdJ0zs4IA98rzwRk2/VkBVyETKuUdUmP0ryqNL6mmsTe1iViL+plx+msfdgEjUuyIXNCTBoT/cqU4s6NqOh779xlDtrr5m/Uki7qDq4iMGLiLwfnSmGJ/dtWk3jCEkKcq/eZJ3iduyJp4i4po3FvXdfhTFzYrT4jtwbu+hHFOp92/nW1XD9qqniZbcwD/ZTOTGI55uCusWiPPTei1DVKrJOAnk35l2zceZNyup5HjNp884FuWT5VoaKoqDP9rTzsAsgMZQUxsrC5fVk+uK+ve4KjQ0JLzlkFaKFcQBJkHYf3SOE/Ztryz7NxUeXlJPdvdOANH+Xh7NUz49snHK5TOduF/j3PiywsY5FB5c35VfsL2iCoZkAtzQ3vdewvlle/9u7AaB+LiyzUWV5M1euK3mp+OR2SsV/eIwuVwAdD543QrgXynTu3jAYrez6zRxfmKf4t35yq+dj/vMYFNNQfXM+rfMHLfZB/NmJaT6n9Kn9k8Q7z7SFNb+d8O0S/foV/yddsWbUXcn4kf1+gNOHKTJ6kJIfz/g4BDDwCyAlgVchmwcWLo2y8ursxxRSZkWhbcf3sIt88eWjtePAJx2UBtNjUn/vX8dtHRE/HV5HdOPX7vbXkGBuqZpnz1BNN1gEggpWa9hbPBuH5QTFTndeb8fGvrI+hHQUHCq17Dw1uLuek+MO/qq+pwUzunHglQIaXI9wtoKXZJNil4p4mp6FTcaQJnaPO2KSS3zrl+yLc6rbfzrtzWt2PP94uO3E5JhMdctXbkfNtfWvB8fvXWoxiS+5P4tX//PoSH9iZIurMKl/DGcO7DXe6eUyDPWF5OzgB9t+lFTiH7WFtKFOH982WLkIUVc9EEf3EnNUy//TiL6O1/ILK9tdPlcV2dGYmlKC/5oRN8HvLcUy1mmn7XzpGlye9eCG1+zt5thAtDo3wWs1SnGjFc6i46/LK3niIkd/QvA4DhpUjsH7JHj5dU1RH38yIxdt/u3oh+rgedW1rOiJUNtrLtnt5DSC+lgCeHPm0pr5wQVj4iUkgw00G83DBcR0sKclvlz5g1oLCEAclzz1Jl/GWgsH5r+raUz/9EdKUDbG5MTI/pw/zqHhvC31vmz/7Ga/TZPmTkN5yb37g5UnI+bQ0jOAb69TU7szjvTdMrMf/YhnSIiTQyHTmELby1y+ox/0jSdLK6PkitUWvz50uZUtQ/3r6Cq+SDyr+0PXP+3SvfbeNqMGi/+Gu2jpZzChVsKwFcf/lZX85TL/4kgv0EkUz7rPgVxByPxv0chvVaj9LVcLskrUYaEZuf9SMTRZ1s4cWhaXOVc2aSSCp4lenPz1JmtA1XeaUiuah/o88MwTAAOf7xTIqc88FIDH5lSQdhVgMbGhDcf3MZzK2vLCsAkCBNHFThlUkdl7l+BPy+tp6soZL31It+6UGxJFGtF2itG08JdtbWZa1oHVZBYGnDu+AF93Xk0SWO6xu/QVO7+ij8LDtX0ngFckd84ZLL2aWnS94DeUm0h7UrpmD/7yaYpM7+Ji760VR2+HUTLA3MebzxtxmyR+PODHVNSX3Oaw03sSyQRkmfaO/NV1rh0v9W0+AWk9/eLaorAtNppM/bumjdnswLqLfNvuKdpyuVfEZfpe85LVmBAYnGy78ZmJd1Fn/u0SAsiQtDwxdYHb1g84Al0/qABF4Z1EaTpKHv2GlgM4K7rAvauVKfvL8vq6eiMKq688vYjWvpMAimmwpQD2hjZVOi7vMzGTDgWLGrASSlxxErADLQbRkxIC3dp0vmhlXd/o2PQKyqkA94E2aGu51JHD+2z+LNqGkT8XdUbOPW3GpJCuXWqmqLIqY0nX3HgNv2FXNBvaVp8mrI9cnfAQ1uS/9C0+Nxgx9Rf9m/JIs4fqrUwt/n1f1X0OcrW9VPExaOihLf29nGrH32tpsXviYupKHC6R/BpqMBFI4jzaJLc1PrgnFsH7VEYxP2LU/slbpgA3GVdwEDklJpIWbI2ywsra6CSBIzEccqkdvYbXb43sHfKO45cX5mOc8q61piFr9QTeyVjXUAGZHFDhJAWbmqtzUxvffi7a3f3Kemsqe07+1ccGsKylnxatZu7pSP/tKo+jSsvIpyPGoh4+7Y8x7WPzmnVIFd394MbFvPeMv/mdSHwTwyi7s7Is65upk/3L2hIQirut1XvfN7/5EB+V7aw84Yf03phrwpv3qyk1Y/6dEgL35We4uRDVAKpdA8n17Xk8p/dVpZjwzABuAuLQKpzkZGJAu05z0OLGyp75ig0NxY5Zb+OXrOB0yCMayxy0r4Vun+d8sTyWl5bHxM5tTZw1XTMcL60qT6pafq+tgfnXMagLX+7Bip6Xl/Zv6WXN/cxkBqJC28tishvpY87TlHEcQEXXbRNzXNtC2bfBXpbb904dhTtC+b8EsJc3MCieJJC22lbl7nZXCwF1UXtrvjYQPafqvxGNe1DXaYgbkrz1Msn9S4iZ+Va58/+REiLn0L1dXHxwPtwipSyk1VXouknWufPvnJ3TtwyDBOA26NmhwrOQdTd8OuBlxorc9d2K81pB7b1Wng6CcLRE7rYc0SF7l+B+S83kkscIhBHu3ASiIrb0NKs6q3UAq3UBs2jQdcT0t+GNP2Qz6VTW/80Z26VvxYGMZb+N0V92djevr6rgy/6O3ry5xoF3qVCH+MDUe4a6DECepeWhEKZ8wCBySNfHX9YNWtAkWgAftd/JSRvlCzBfcxtmX1rf2thAPHYWky/SJqs6W9M2su+Rf17S6Kq9++IixD0fsq0/uuPuqj4FzQswUXl5gnnM02Ke0dfTurWP91wSxA9PWjyXVTX0X1v0qdVsLutYU87Q9X1IS3+pxbdlJYH53ynssWXSr/30WA3dRaHY2BJIOzaSSBxdyLIE6/WsaY1YnRj0r9wC8IJ+3bQVJPQVXSbCcGgcMp+7UisUOj/GZIWHfNfbsALOFEyu3D5KpXQoiEs16pao4oK2gXSEoRlQnhRgzwm4v/S8uB1iwYxmHXVj6WqtmgrqN1rs4spiU+JwjINaWPvtc8UJ0nXYI9d9F2HoS5Dmizv/TgCIazNiP/TQI/RXIweb42SB3DuAMp4O8VFEnw4FXh6E4v3+rLzLgLoepf6qi5Ky7zrlzRNmfElUf1C2espAkKL9L7v/sa0xoXqxtT68E0vNU65/MtO3T/2OSZ0nSQu3VS8J+QPDqG4vNy8oooKvxjotVs176b2pqkzfiLKB8qvfwfoyXDNTTCrrLWw7YHZLwIfb556+bWapueIhHeiHI/IWHGRbNVuTkNRQ1gthMcU/b2Q/KZl/s1V3cfOSVFhmYa0YdtkgLshuQ8NwwQgw9gF7MB7xYuyfH3MX5fX8ZbDWyH0n7Sx3+g8B+xR4K/La3GbuG0zPnDqfu3976Pb/fvq6izPrKgl8krkS+PZVWnrKtw8blT2u5Cp6nsrCw0pkFTaYaCiF/SakV8bN6H9m9WOpVLiNgktCz+5mSur46FvrBp39lUn9HmuI17LDf7cVj4xZsyYw12mVvuc03mzcoPpzcs5M946Lo2ivq9d02YKo2XN67PHTZh4c7l5d2vbdMXCW7pgTnXnPH/OzePOvur7UN4VvHHf120xX6O+MW5C++z+x3Rddet9/g2zx5191Xf7H9OtG8TGmrPrOsbc33FOX9cOYOXd13cOao24UV8Yl2n/ct/rP0NrH+Jvs+tayti9Gbi5/tRPjRUfHeTSwkSBBsQFRdqB9aKs1mxY0vrHG9cw4DjLsUvGnd1+/LZ8Vq0c8UYOwzABuIu6gLtjACNX8lUVUscDLzbyliNa+peSCtmawHETO1j4St2GuL00COOaChy2Z64y968vtX9b0xERe4j9Lh4DuPDW4koYHvE9z84qrHyW7d1jVFdujxjFZ+8srGI7nNvv5uRXQr7asfU/7wNLAK1sbm8d4FrYlmPahFmzwipo3+bXbt6sZCVsk/o53a0M3wD+tG0GPyusvBuL9TWwGEBjwGVgnIDvbiLsnfLgy40kBVeZKVGUk/Ztx22SOJIEOGRsjrFNxcoEoML9LzYRVNDurGQvu2khaMMwDMMwTACyHcrAOFF8d8xd5JRnV9SyeFVNZW0kg3DsPp3UZ8KG4wYVjp/YiUShogG3d0Y8tLihZIXsFqHeWlgahmEYhglAYxvFAGp3JREpGdycwLrOiAdfbqhQAMKk0QX2Hlkg7bb2RU45YWKFngkfeHp5LYtXZzd0FHHd4zEMwzAMwwSgsY1iAJGtLW5/+Ftzhe5bobEu4bBxORIVgkJzbcqRe3VVXP7l3hea6Cy6Da5rJzrgclqGYRiGYZgAxCyAlc2wcxtbr8VeeWRJPa+tzVRmBey2+IVQSgDZd1SeCZXU/xNIC44/Pt/UffwN1R0MwzAMwzABaGxP0eid8nprzLwXGytrC6fCm/bppCYOFFPhyL26yNaE/k2RTnn+9Vqeeq2OeAuhaRrQMAzDMEwAbneClqxZQfvf0m7XJzurC7jXGqvCr58eUZkbN8DBY3M01aQEhWMmdFbWTs4pdz/XREuXt5g/wzAMwzDY4XUAm2pSvKvMHSkCaYCOvB8Wlquh0FKxVxYsamD5mgwTRvXjzlVhXFORSaMLrOmIOGqvLtD+3b+h6Pjts82blZAxDMMwDMPY7gJQtRQP998fXMxB43No2r+cEqcsW5Nl+ncOoHOLlmjspBZA75QVLRnmvdjIJZNX9yMAIZNNOWhsjhffyHLQmHz/HUCc8sLyWh7fpIC0YRiGYRjGDrMACrDvqAKTxuYgrayThVN2yczVXz89gktOWVPRpB2zVyfPrqhlTFOxfwugL7l/13dF1MbBVrlhGIZhGOzwGMAkSEn8VbgllcTK7UQuYCi5gR/qdgP3mw2swmF75jh27w7iTD8JIAKh4LjrmRHm/jUMwzAMY3gIQO1uSVaV6JLq/75a8RNUKopJHCpJ5Z3yeluG+19s6j8bOMCBY3KcfmBbRckfL66s4fFXzf1rGIZhGMZwEYBAPpHKTWkKtXEgqlDMqAq1cSAbVSd+ugquInEnQxwTWVE2cBAmjCxw5qGtkPYvAO95vol1nZFl/xqGYRiGMQwEoJRKwHTkfVWKsTGbMqYh2dAOrS9ShXFNRRqyaf+xcpuMa32XJ1Tw90NpU4u98tDiytzANZEyrinp95xCUfjtM80m/gzDMAzDGB4CUCjV/1vREldWy647/q2+LuWo8V0VxQImqXDs3p1ka9PK1VqA11ri7T75PUWhK3IDV6I+vbJoVQ2PLasn9pb8YRiGYRjGMHEBJ0F4aXW2Ol+qKB88eTWx1z6LQgeF2kzg4hPWVG79A0gdL63K7rCkiV89NaKyjOgK4v/uea6ZNeb+NQzDMAxjOAlAJ8oTr9RBUoVCSRxnHd7CJ057g66C28oSqEAxFXJFx4xpK5l8YFvl+3fKug7P82/UEu2AnOjYBx5a3MCra7OVWQH7QBPHXeb+NQzDMAxjuAnAyMHjy+tY1Rr3X/6ETd3HwlfPf5UvnPsaYxqKJcGXOHKJIwThoDE55kxfyqx3La/O+ueVvy6vY/n6GOe2vwXQC7zRFnPfC42DE4BeWbQqy8Jl9cTO3L+GYRiGYQyjQtDeKa+uy3DfC01MP3l1Zf1wAQJkI+VL717OJ05bxd9W1LJ4TRYo9cp90z6dNDcWIXFVZ2r8+qkR5BO3w4omq8Jvnh7Bh05ZPSj37x+fa2JNR0TNblr8+eU7OTorXJAkEEWQpKzedyy3yBkkvf39qz9jdJLnMufJhACRQ4oJr+x3Cd/u6ziLb+fNNVnOzhfQyCFJyopHPTdPn957jvbLtzEu8nxalKjSK5PNILk8d+93MfdXev5/uYV49EhOkIQzcRwZlDFOSAVWBuVxPPfuN50nqpnTVb+gsTPH5c5Rn4aysakFhHUR/K2zyKMHf4jWSva95fxvOPcIySv3TrqIP/Z538wlszRlpvOMDGHjXZ+JkHyRZ/a7mNuqXUOLb+OcbIaphaS0P1cKQ1af4da9L+CVfr8/lz2d8qlqrvWmZBxSSFk06WK+29vny3/EHknEpar0BC2nSYFbD/wwb1RznJd+xEGx4wznOTlN2QuhRpU1IjwvcF9Ux4IJ76azqrmby6k1Ee/suS8qupfu4PyaiBPzCZqNkELCE/u+nzvL/f3SuRzv4T1JqPwpn4mQtMjd+1RxLxmGCUC2XTrIDx8dzUXHry3V+Kv0VlYgKZVEmTA6vzGOUKXUHq3oqraavb4myy+fHElmB9bM68kGfmVNln1G5ysXxVu5f0dUnlyzC+ISjqtv4EsFD3EErR0sfWUV/wW9C0ANjFK4pjaLC6G0nMTB0h+xfN8P8Ks+Yk3PaKjh8066j9PO84fDrZQp0pOBccA1NTX0GcO6KXVZyOVIobKX1pLbOdN7ZqWBU2trcaobe21319H8YL5IftmPubuY8oUDLuFJKiqPRFOAL9Rn+xCA3RSKkM3wwtI7+ObE93Gr9FPyc8v530QA0tXOGTqX+2V6+cJHSwucGNfw9TjavK94NgO5hN9CdQJQ5+KXBr5Um+Vk7zff37pWOoCv9nsvJ4zXiGtqspVf682EfwyFNh6B3gVgpzAuA9fW15T+PV+EAL+CygTgoh+yr8/wfx2cF3maRCDyG7P0nEC+wOdDjqcW3c61+1/MjysefGByffd9kYlgfTtPQt8CEOWC+lo+7ApQk4F8Cz+D8gKwGDihqYHPF4qVz2lNBtYWKr+XDMNcwNuQTBR44KVG7n++kQH9Tg5SsvQVu7dEBiSacMqt88ewbF0G73accPJOWdkWcf9A3cBeWbI6y1+W1e1QIbujEUfSlYeeDejqR4CoQGfP33f2/KbwfHXxzxnRRzZ7cYvj5Po8jiOkgfym38kXSi/vvjaR3oXrVi/127k6ivh1FHGaCK4rX/p+kpa2fBFyBRDIZjO8MxPzx6U/ZnplPyxQoKvs2AulfXflS4In8hycyfDtpT/mpr/cQlzN/PdsrZ3g4LhFCUf0rba4IPLQmdv8+115QMlXu34WJRwh8Ka2zs331Vm6uhf0dz7dAkWTQNLb9cxtMcZcmTWAUij7i10IqhvnLEkoqKOih+ji23lzFDOvJuZDCk09x0tSSAIUi6V9KuA9R8WeO5bcwTefnkumQk9GUs190fO7YbPvSN/XTbY4Rs9aH6p7yTBMAG6HcjD5RPjyXRPo6Ix2zCjiwFNL6/n2/LFkIh0WTeZ+/XR3NrBULwDvfb6J1e2xJYAMkkICNVkO1xz/yLYrhq4h0BYC60NKS29bktDan4DtdqF9tibDV1WpyZdEHtkMBKWYpryepLwRlJCNSy/2rjw42CNyfG/x7Zw7kPGHQHsIrA+B9WmgIwQ0E5csjcWkZAmsyfKpPZr5VLXPBemuFVqTJes955X72ye+T70G3pmkA+sW1PsPMd5dkyW7peWumIDzvGlEA0f3u4+IRGBt2tt11Y3WTCkJ4NyWayBJaRWpzIVeDUvncrxz/CSK2LcrDyGUrI0AaWB1kvJaGujKxiUrYKFYug51Wa6sT7h22N6wSlruHqr2XjIME4DbiWxUcnv+668mlNyW21O4eKWtI+LKn0xkXWeEHwZu04wPPLyk5AamWmtkItz1TDOm/YaGfBG844qXbuOEoc+CB1EKolwYEt4UUo7pbesqcEzqubWfeLVjnfBvaQppAF8Kf83nC1wvcIp6jpUMbwop0/IFvi9CEIFiCuKoRbjhhbmMqa7FIojjYyHhTSHhTS7maOc5sZDnixpod67kjk1L9pZ/WPojRlYq/hTyIdAlUhIoKBe8cD3Z3v5+RMwpkeegJAUUDYE1qgOv0663EKtyXprSE5bSooE/Rr50PjUxmdhxfn/7aXW8kDpOTKPNr6cEjlN4Mu4OusnEEITrtlwDhSLHZJWPDeWaW/6/1IWUG7MxowvF0lzHEeSL/C6knFsocmwIHAccnyvwL0FZ03PeXQWIY65cfBvnDLf7NCrN5UvBc3K5+yikHJMv9n8vGQYWA7i9RWDg2w+OZUx9wj+9Y3nJ+lVNBu+Azljpyjtm3LEv819uHDYJE05gZWspG/jDY3OV1wV0ytLVWR5dWm+9f4fAmqDgQkCyMXVB+Zr+hXPkBIpDfSQfsWzf6Swd5H6urslQ35UviRaBfEj5+/0u4fYt/m4FMH/JHTwTeb6WhpKFpy7L/p05PkYFsW1bqLXX9v/gVmNfuOg2WrIRs0MouRW9Y1IhcAJwd7/L2EESWA287h3HF1NwwlHxeI4DHuplDBdmYlyuAAo5gT87zzlhgLfzspEc7ZRjimmpUkExsAjPd1U5s1RgHgKct/i/uXa/vy/v2jxyOgVgGb276nOyqZhW1kz64KDXQP8/aDq4sDbDyfnCRvGZT7hl8TguP2PzBKmVwLVL7uD+EPild4zu/mHhE+Gf9T7uKZdQxQ7yJKlQWLuORSd8csjvUcPALIDb8gaWktXi3363F1/8+T4UgsC2dMdmAsvXZPjwf+/PHQtHDcts2V8/PQJNqytjc98LTaxq2zFlbHaZG6F0J6wSZV63dYSamLcseWForTFsSN0c3I+vJXPZTxzn5osbkweKge/0Iv42sO/7+HoSuCsT9XTNAREuWTaX2ipfvL6Ma3tuIWF1tyWSyEPsOIjqonvvFylZn7IZIkm5cMs/enkuzcC5xaT0/BBhaYDnYj+ICQ28uyYmVgXvIcATWeGeNGWtd92C1nN4qOHEASn+ufitWonLtn/+zp2LF+EjPTl03Wv7mfosnzujjJib9H7+lKR8uScRppCACJMXvcZxw/BHm4wduWMNGYZhAnAQhaG9U75+z3je958H8uSyOojD0AlBoZRo4pW7nhjJOTccwv8+NZKaePiJpThSHl7cwCurK3QDC2gq/Obp5iGJgWK3NwASq/CfxYR2JyW3qnNcs3wuE4fdWFOmZTM0hdCduZnQjnJjPz+4VAM3pKGUNJCkoMrhIXAYQ+NPyKF09KzF7ni++koT/AUyIfBIMSHXE0+owrtXfH+LfRQ5PfJMStPuDFblEQdr3QCfZk/PJaPKu5OwcSwO/rTXdFap8IzvdodmIryH9+xMa/qEAnujnFRMN3oagFvGnE9bP78rf1AosGyDCzxLFPmSNXRYIWgr5TPFDcMYpi7gTS2BNXHgt8+M4JHFDbz3uLX83amrOW5iR0kIpt1lXrRytyiu9M98l+dPLzTzX38aw6+fHkExlUHV+/NOu8dUoYCMtGJx5kV5oy3m/hcb+fCELii4fq1/r72R5ZElDRW7f6W77EzpHCob/+7gWtZSGGqDFnicDHOzWT7alYfaLHt25vi/ULKibKhKPkgSGZzLygnH9iT8RB7yRZ6f9BzP9/e9tMhCYFUUMS5NoSaDzxc4AnhssOfkAweIY8+ecjGqoLCqCgWeVeF5VV6KI47stvAdWIg5DfjDhuN4Lox8t4AtPT/uxXHAQMddHzjOOY5M0m4xnScvysPdH9/nhakbBDO882/f4V8P+3jfAmoYZcYf5j2NqqXnbL5IwcF9/X1v3w+wbukdPBp5Jnb/UCDo8LMAqhKPSBn3wlxyDWX+pgYKo6bTYq97wxiGAnDDjRoH2gueW+aP5fa/jObNB7dy7hEtnLhPBxNHFWiuS0rOpy2tY9qzlcrBrGmPeWFllvteaOK3zzbz5Kt15BNHNgqDEjNO4NV1GZ5cUl95zUGvtOVcxSJQBO58fBRvmtjZf2mbKPCHp0awuj0mU0E5HQGKQXhyeR17tMaVlc7xykuv12xWZ22XRYiJqYnga7k8052jIVeAOOKSJbcxd9Il/GaIXlrOw9GLb+vdOlYfQ96xap8LeZXytQgn9cS7dVu+XpZZ/ZcDOeBDrFpyB8udMC7t/q5SnYUzhK1dh6/ezsGJcF3kyRaT0n7zRfJO+XPFqdEQO6EV4f7IcWSRUhHfrpSLegTgC3MZoylvLaalY3Tl6cp67i8GjhmEk+C8bIaoK19KLEgDzxdW8VK3pfXeXJF/EcElASLPgTV1nAb8budY0uwT++7EJg9pwqpCsbKagQrP9zy3QgCEva65BjdrFsMidiZJQODAVHgkDmihV68K0pIyHyore2QYJgDZsS7h2ljJJ8KvnxrJr58aSX0mZa/mIhNH5TlgjzwTRhQ2uHCTIHQVhLa8Z01HxLK1GV5Zl2VFS0xn0eFdyYI1FPF+NXHgxgfGccMD46r2Qmd8qDgxZt6LjUz9j8MqyowuuaZChXFuyrrOiAtuPXBAnvRdvcSMCE6Ehr0v5vElP+Y7NTGf7cqDc0QqfPXlucw/YDotTgaebRoUxJERuFPKZohAkudG4PI+rseWtdlaKzxHXXwb63quZbewH1uplbQ7XfeaxbezckMcvjA6gZNjz6hi0nOvQEeO3+97MX/jkqpCMX0h8JskLZ17d5ziWS/8gKaDP0RrnDAlk2F8MenOpE15Yq/pvLL0DmoHclUW/zc1qhvLyUQOCjDv4CtK9ega63msPcei2HNgkkJcOuaFO4sABDIbXPKl38i5EXtUVJ8PVdb2lMTR0v80f+wIsrOGSUkVLT2TIucYX+7ZFEVQSCpb34ZhAnDYCMGSGAIopsKiNVleXJXl7uekx7W04aHWYzmTbgHpXMmdWruTtkRzUnlzFKv7N3Qu4CiCXKEkrArCVyTPu+OI/QtFqKvhyI4cVwBfViXRoYhN7eOz/qpBKpu7kFWruJdlq34xUs08ZWLO3jTeTrUk1HrEX10Wugq8QszVIlVZixwRNXllfpywLIqYmAYQxz5xliOAhxDOiHzpWL40ht8K6BJBB+KYd/WcIHBYjwAspCjw257Px5xP25Lb+UOPACyWsoHPXTaXUROns3a4r+sgFDez3ivO5yuL/ZYtHi8i4GsYXk+c7m48lO2yBIgliRjGTiUAt3SLRqJEDkCHRfmBnfkYphn7KETsSy/Hg6ezavGP+ReF26Q7E9IJV/ztNr4j0D5Yl7jv4xUcOQj9JWgp62UTK54TRlfqfl56B6M2bRMnwppqrZg9si50i78NxZiVJFfkt0Xl8we+l+eqnf80JTry/bQvup274ohPJXmoifH5PCcBD4lw6oZYvQJ5L/xv93kN6Iqocn5NBt+VL7lIk4TXvOfJTTOjFX5fSPiUCC5NIRMzoZhwBvDT4b6mPbT0tDnstuA2vtFCPbC+grnZY9OEHqB1r3dVZj3cXpn7IfBGLs93tUxMbT7FEXjZnm6GsZMKQMPYjnnxG4TEpGf58ZJDeF9tDeflClCbZRQ5/kHh6YH0ee15kWqgkBT5nMIrvf1NkuKQUgxaH/t5seflnAZQOHTZXGonTu/bPbf8F0xQYd+eRI0QoNoXZDHlBYFWLbXmGut9yVLnBFKlJZ/nMwd/qHz8YiXEwtx8kUulu1SKwskv/IC9gYPTULLW5vMsnBTx9ECP8cT3qSfwjh4B2x3nNjKk3LPZryQlSjYxyXoHReW9O4MAFGFRISU4wYVSotPohhomAcu7RZ689itqOxaTchD86BGKPTF+4jh6Q5xpSdwv6cuiKwOwwcogKlH4kgB8fdLFfN4eXIZhAtAwhuyGkFmERXO5Ol/gdO8Y2V1z70Oq3FQo9lQuGUDxWggu4a6JH+5b5PWT6P7nnq4OaQDv2T+kTAb+2Nf3kjxvy8aMLBQ3WtGIKssA7gmzEOHTL43hgTevQl+Bw4My3zua0gA1GUZr4Argc4O5Dup4OE15LhNzeFrKvj0yk+HNXkrHcREE+JlMH3gJkOYMJznHwUmymSW1LvIculmppU2snD2t4RTOWvIDxk/6ECuG83rWlJfEs9w79klKWd+Sz3MB8CeA++/H79fJf9TvzdtDO+lHD2fxB37Ae2qhKQinbGbdlV4Kcm++uPM9luVusTlq+S3UTfgknX18a8+wyfoKVGdhVMVV8sPHMIxhWAfQMIYTW6a37j+d59PAV+OoZCFyjrHO8R6FZDCudI16b3FWhVJ9NAm80lOjLvJ4Vf75L7cQl/vKsrmMEvgHDRsD5AM8tu86Xqxq7IHkjDNIZDrpxOk8pcp3MvFmfXMvXfyTTUTUAJg4nS6BX0a+JHAR9gYu7mlHlyvQgfCrQWYRXJCNN9YU8B4yUcm1uGHrLlbf0yOXbsFdk2EPiTl7uK/nfT/AOlXm9RTJLiaA4+8W/6h0fc44g8QV+GYxIc7G7F+b4cxsxDeSmKszESN7Wgx25WlPld/3E4/8apJu9qNkUr6JKeX+fvHtTEI4uUeAU6retdieQoZhAtAwhgXZBm7I5Xk0G2+wbBwtsENLiU+czloC3+sRXoUiZDOcOWYE33ji+1uXl3npp4xV5buZmMOK3S9pKcVR3STVttFym1s+I+W6XJ43fLdYy2Zoosg/D1qMKz/LFShqaazNGnhbkpaC/lV5aP/3VydcN+Vv36EROLdHfMQRpAkP5QvM6Mozc9MtX2BGociVqfLaprGbIXDRzhBPmwrfzhdJeoqbxxGjJeL7S28v1U6c+GFeCgmX5BNa8gUQz8cdXL5plxlV7jrg4r7nO5fjsULCOtf9o8Q5Igff6BGbm/LybYxzjjnZuNRuToB8ERW4n+pc3MGsf4ZhLmDD2CZMeDedy+7gc8WUu52QCTo8xpWNmNOV433ZmIPzxVKGauyZMSLDlGU/5jYVXghFHJ5jpcgHMjEH9LzUa7LQmeOeSZ65gx3H3hfzypIfcWOcYVaaQr4A3vG+xXdw837v31BQuWpeGc8Tk17nsWzMyYUE51x3we5Sy/CfyCDK8dTVc6p4Dkg2jXFz3DTpffyw3HcW3c4hmZhPdeVLcy3C1EW3M2m/i1kynNfvAe9nwZLb+F59HR/vzJV+LGQiTiwq85f8mB9pYIFAIU14No45tZhsjG3oLjK+1ilfpp8MvEP+juWL7+BH2ZjLO7uzwuOYI5OEBxbfzu3APAIBz3EOPhBH7L9BZGagM899+x1U+XoJpWoQI5fewYcDFChbvgs68zx7wCU8aU8zwzABaBhVMfH9PLDodv6zvobLuvLDY0x7TWfV0h/xscTxy0zMqEKxlK0cRxzrHcemASRbcmUmaakYMEBtBnJ5nneBT8rF5V+c1RDDTbkCfx97JhVTyGbI5vJ8UZV3VVkKZgNnnEGy5HZ+6hwnwwarEl0F1qnbWKqFgdVjvLAuRrrrPNJVYF0K8/rpF/yLQpFPAhIC1GRpzhV5B/Tdgo8dn92uyyKu7sxxaF2WKZ350jrxjj3jiKuCcpVqyTrYU8pHN2Z1txUDn9r/Ep6hMuvwtV05zqrNcmhXfkO5njHZiJmqzOy5hklaEqJQcrvnC6yVlKvkhMqt0WkKXtgnE/M/fRXar8lAocC/gwlAwzAXsGEMgNoiX87lWRxHwyrGa36xwAVpyst12ZLFJkkgVyi9fAvd/7/b9UddFnJFHhbHO/f9AIuGahwTPsDqEPim9xvceXjPuUvv5NxBCTXP/3YV6OypO5iJQOD+A6azbKD7XPzfjEB4W4/Y6d7ngoMu7j0ru4ck8FCSsiTymxRHDlyoOvyfoxOnszYNvDdX4Nc1me4i2lpaG4Viaa2E0F1yy5f+6RykyppQ6EcYb8J+03k9CbwvX+SvPesxhNJx8sWN6zHp7uNcl4U0sDRVLt7vgzwxkMLquQJ05fvedJCtFw3DBKBhDG9Th3hfClr3vqcMWnkKRQSIvNvkO658Zu/4D/NGUP5FFY2qOA4JorrxOKpEkgxdOcb9P8gDnZ1Myxe5Nk1Z7LqTFmoypa07hkvTlMe7ilzZ2cZbJ06vKgPZb5gjB1KmF3J9xH/n8jydzXQXco8RTfnSiu/33vJuy/nvbV72u4gXgPk1mZJg6LYE/qS3ciKVXntXw7SaDPv2JH44Bxr6Tyg5+EO0Cvw+m9lQggQRTnvlxxxeoSXObzpGGYBwlARh07UEERWupQMuYWXudd7bleNjacoClKSXdUIxYZEG8hogEzHJZ/juC9dXnrR0wCU86SLOzBX5Sgi8LFISnJsex5d6OS/PF7mh6Ji2/8Ubez1XfI9XuvlSAWx7QBoG5gI2dk0K8LuoyOQEkCKoo2ufZyjrsPUFXnH1TNOA7/kO8Gxfx5j0fu54+XZeqImIe74ThM4jLipvYfAdvCyNnNZjKYoguK6hs75BKf4K+Jdlc/mmwlH5AkcFZbQT1HmWu5SnXn2dpyZfVV3AfFvE6trA20IgKgIxUJvv3R04bjrtK27nXcD4BEiKJRm2vLX32LFN579nXtaEzRMNRNCX5/KJEJhQVOjqgmzci6XI8fUk4QcJEKeAL9+lw2VYmBEmt3aPKilAfcxTlcxHqnwpTfl+UrL+EXsEX0EpmOmE8EM+VizSkHS7L1GWVv2LPcviJOH0DVZHQWvylYv57hZ3/6X38f0lKziqkHB0GthXoOAdb4jjhRSecspH44hvBoXGWt7ZPo6vXHMNn6u0D/De72EN8IWX5/LvWuDIVDlYlH2CIj5iRUh5Iet5Zq/prKrm/DXmf4uBZ5IqvpOmkBZKdQ8NwxiCphDNU2fMx0WnEVKbRaOyxeZjNCn+Q8v82d+y2TCM4cs11+D+7lBmxxHnpCmKoJryqUmXcK/NjmFgFkDDMAxj12PWLMIsuPzpuTSMLqDrm3D5VoLNjGGYADQMwzB2cY6cTrvNgmFgSSCGYRiGYRjGbiwAFUurNwaybjSxWTAMwzCMndUCqNJh02dU17hdEdFOmwnDMAzD2EkFoEBHmXJghlFGAQYUbzFFhmEYhrHTuoAdr9n0GdU1pAqkEt6wuTAMwzCMndUFvEXBVsPot+KkakekusQmwzAMwzB22ixgXaRqRaCNqmqOr4jSztU2F4ZhGIaxkwrAYghPEsJaxCrJGJXoP4cKT61Z8F9tNhmGYRiGsZMKwK4Fe7yu8DRiiSBGpR5gfdBmwjAMwzB2ahfwrKAwzzKBjUrkn4a0KGk63+bCMAzDMHbyTiAO+WUIScE0oNH3QnGg4YnWltV/tckwDMMwjJ1cALZ05Z4UeEzE20walLf/CSryM569s2CzYRiGYRg7ey/ghbcWNYTvYSZAo6z6E0KarBctzrXJMAzDMIxdQQAC0t72Yw3FRZYNbPS+QDwielvL/JsX2WQYhmEYxi4iAFv++j/rCdxsAtDozfqnadKeKjfaZBiGYRjGLiQAAXyRWzUUn8RZLKCxqf7zAN9unz/nWZsNwzAMw9jFBODaR+e0BpEvoWozamxw/YY0WRzQf7fJMAzDMIxdUAACtD8w8pca0u+Ji2xWTf2BhkSQf2ifP2eVzYdhGIZh7KICEGYFzYb/E0LyVxOBu7vxL0I1XN8y//pf2GwYhmEYxi4tAKHtjzeukUT/XkP6usUD7qb4iJAUflvflf9XmwzDMAzDGKav66HeYf7VR1+P9j7pMRE5T5yrsbhAdiPLX4wmyYMk0fQ1f76x1WbEMAzDMHYTAQhQfOXRJZmJJz0j8DacrzMRuHtY/jRJHkjEvb99wXUW92cYhmEYu5sABCgse+SFeJ+TF4hytvioGQ022+yiCR8uRtPkfzWfXtLx0Jw3bE4MwzAMYzcVgACFVx5ZFk049m7BvUl8tI9ZAnc17edAIGg6pznxn1r96Gxz+xqGYRjGzmG+2faMOmlGU5qVfwP5DM55Qmozv5MvG3GekKYrkPC51gfn/MjmxDAMwzBMAPZK0+kzzxZlFi46FQ2YW3hndPd6CGlR0R+IFq+1Hr+GYRiGYQKwf065srYpTj8mcBnOHwpACIC5h4dzT18Rj4Y0Be4G+XrLg9fdaxNjGIZhGCYAq2Lk8Zc2F+tq3uuQD4Ce4lxUqyho92aCcMcuCxFEHIpCSFeB3E0i32156Lr77OIYhmEYhgnAQVN/+pVHeQ3nCZyuGo4UZKz4yCpJ7wBUFdW0C9VXRXiCwO98Nvr92nu/tdxmxzAMwzBMAG4TGqb9wx6SFA8U0f1UONThxihaI1AzHMe70ws+SFDJqdDlhKUh8HxIWdJRyC1i4a2dNkOGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYRiGYQwJ/x+lO82oEi9C3wAAAABJRU5ErkJggg==" alt="JM Dépannage Informatique"></a>
+  <nav><a href="#services">Services et tarifs</a><a href="#rdv">Rendez-vous</a><a href="#deroule">Comment ça se passe</a><a href="#zone">Zone</a><a href="#contact">Contact</a></nav>
+  <a class="tel" href="tel:+33670279824">06 70 27 98 24</a>
+</div></header>
+
+<style>
+.hero{background:var(--navy);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,5vw,54px);font-weight:800;margin-bottom:16px}
+.hero p{font-size:clamp(17px,1.6vw,19px);color:#d6e4f5;max-width:52ch;margin:0 0 24px}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap}.hero .btn.o{color:#fff}
+.ticks{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:0;list-style:none;font-weight:600;color:#fff}
+.ticks li::before{content:"✓";color:var(--sun);font-weight:800;margin-right:8px}
+.art{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.art{max-width:460px;margin:0 auto}}
+</style>
+<section class="band hero" id="accueil"><div class="wrap">
+  <div>
+    <h1>Votre ordinateur rame&nbsp;? Je viens chez vous le remettre en forme.</h1>
+    <p>Dépannage informatique à domicile à Guern, Pontivy, Baud et alentours. PC lent, virus, Windows, imprimante, box internet&nbsp;: j'explique tout simplement, sans jargon.</p>
+    <div class="acts"><a class="btn y" href="tel:+33670279824">Appeler le 06 70 27 98 24</a><a class="btn o" href="#rdv">Prendre rendez-vous</a></div>
+    <ul class="ticks"><li>Devis gratuit</li><li>Déplacement offert jusqu'à 10 km</li><li>Rapport remis à la fin</li></ul>
+  </div>
+  <svg class="art" viewBox="0 0 520 400" role="img" aria-label="Un ordinateur de bureau réparé, l'écran affiche une coche">
+    <defs>
+      <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d5596"/><stop offset="1" stop-color="#0c335c"/></linearGradient>
+      <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8f1fb"/><stop offset="1" stop-color="#bcd5f0"/></linearGradient>
+      <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c98a4b"/><stop offset="1" stop-color="#9c6532"/></linearGradient>
+    </defs>
+    <circle cx="300" cy="170" r="150" fill="url(#g1)"/>
+    <circle cx="300" cy="170" r="150" fill="none" stroke="#f5b301" stroke-width="2" stroke-dasharray="4 10" opacity=".6"/>
+    <rect x="40" y="300" width="460" height="22" rx="6" fill="url(#g3)"/>
+    <rect x="60" y="322" width="16" height="70" fill="#8a582a"/><rect x="464" y="322" width="16" height="70" fill="#8a582a"/>
+    <rect x="370" y="150" width="88" height="150" rx="10" fill="#e3e9f1"/><rect x="370" y="150" width="88" height="150" rx="10" fill="none" stroke="#9fb2c8" stroke-width="2"/>
+    <rect x="384" y="170" width="60" height="8" rx="4" fill="#9fb2c8"/><rect x="384" y="186" width="60" height="8" rx="4" fill="#9fb2c8"/>
+    <circle cx="414" cy="270" r="9" fill="#f5b301"/>
+    <rect x="110" y="96" width="240" height="160" rx="14" fill="#0a1f38"/>
+    <rect x="122" y="108" width="216" height="136" rx="6" fill="url(#g2)"/>
+    <circle cx="230" cy="172" r="40" fill="#f5b301"/>
+    <path d="M211 172l13 13 26-28" fill="none" stroke="#0f3d6e" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="212" y="256" width="36" height="28" fill="#0a1f38"/><rect x="176" y="282" width="108" height="14" rx="6" fill="#0a1f38"/>
+    <g transform="translate(78 250) rotate(-28)"><rect x="0" y="0" width="74" height="12" rx="6" fill="#c7d2de"/><path d="M72 -8a16 16 0 1 0 0 28l-10-8v-12z" fill="#c7d2de"/></g>
+    <path d="M440 70l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" fill="#f5b301"/>
+    <path d="M150 50l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#ffffff" opacity=".8"/>
+  </svg>
+</div></section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.s{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 20px 18px;display:flex;flex-direction:column;gap:6px}
+.s h3{font-size:19px;font-weight:800}
+.ic{width:48px;height:48px;padding:6px;border-radius:12px;background:var(--sky);fill:none;stroke:var(--navy);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:6px}
+.s.big .ic{background:#ffffff1f;stroke:var(--sun)}
+:root[data-theme=dark] .ic{stroke:var(--sun)}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .ic{stroke:var(--sun)}}.s p{margin:0;color:var(--soft);font-size:15.5px;flex:1}
+.s .pr{font-weight:800;font-size:20px;color:var(--navy);white-space:nowrap;margin-top:8px}
+:root[data-theme=dark] .s .pr{color:var(--sun)}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .s .pr{color:var(--sun)}}
+.s.big{background:var(--navy);color:#fff;border-color:var(--navy)}.s.big p{color:#d6e4f5}.s.big .pr{color:var(--sun)}
+.note{font-size:15px;color:var(--soft);margin:18px 0 0}
+</style>
+<section class="band" id="services"><div class="wrap">
+  <h2>Services et tarifs</h2>
+  <p class="lead">Des prix clairs, annoncés avant de commencer. Les pièces éventuelles (mémoire, disque…) sont en plus, toujours indiquées sur le devis.</p>
+  <div class="svc" id="svc"></div>
+  <p class="note">Micro-entreprise : TVA non applicable, art. 293 B du CGI — le prix affiché est le prix payé. Travail au-delà d'1 h hors forfait : 30 €/h. Paiement par espèces, chèque ou virement.</p>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;counter-reset:st;padding:0;margin:0;list-style:none}
+.steps li{background:var(--card);border-radius:16px;padding:20px;border:1px solid var(--line);counter-increment:st}
+.steps li::before{content:counter(st);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--sun);color:#14202e;font-weight:800;margin-bottom:10px}
+.steps b{display:block;font-size:18px;margin-bottom:4px}.steps span{color:var(--soft);font-size:15.5px}
+#deroule{background:var(--sky)}
+</style>
+<section class="band" id="deroule"><div class="wrap">
+  <h2>Comment ça se passe</h2>
+  <p class="lead">Pas de mauvaise surprise : vous savez toujours ce que je fais et combien ça coûte.</p>
+  <ol class="steps">
+    <li><b>Vous m'appelez</b><span>Vous m'expliquez le problème, je vous donne le prix du diagnostic et du déplacement.</span></li>
+    <li><b>Je viens chez vous</b><span>Je regarde l'ordinateur avec vous et je vous explique simplement ce qui ne va pas.</span></li>
+    <li><b>Devis avant travaux</b><span>Si une réparation ou une pièce est nécessaire, je vous fais un devis. Rien n'est fait sans votre accord.</span></li>
+    <li><b>Réparation et rapport</b><span>Je teste tout devant vous et je vous remets un rapport clair de ce qui a été fait, avec mes conseils.</span></li>
+  </ol>
+</div></section>
+
+
+<style>
+#rdv{background:var(--sky)}
+.rv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.box h3{font-size:20px;font-weight:800;margin-bottom:6px}.box p{color:var(--soft);margin:0 0 14px;font-size:15.5px}
+.box label{display:block;font-weight:700;margin-bottom:6px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.row input{flex:1 1 220px;min-height:48px;font:inherit;font-size:16px;padding:0 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+.row input:focus{outline:3px solid var(--sun);outline-offset:1px}
+button.btn{border:0;cursor:pointer;font-family:inherit}
+.res{margin-top:16px;padding:16px;border-radius:14px;background:var(--sky);display:none}
+.res.on{display:block}.res .big{font-size:clamp(26px,4vw,34px);font-weight:800;color:var(--navy);white-space:nowrap}
+:root[data-theme=dark] .res .big{color:var(--sun)}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .res .big{color:var(--sun)}}
+.res b,.box b{white-space:nowrap}
+.res small{display:block;color:var(--soft);font-size:14px;margin-top:6px}
+.cal .btn{margin-top:4px}.cal ul{margin:0 0 16px;padding-left:20px;color:var(--soft);font-size:15.5px}
+@media(max-width:820px){.rv{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="rdv"><div class="wrap">
+  <h2>Prendre rendez-vous</h2>
+  <p class="lead">Estimez d'abord vos frais de déplacement, puis choisissez un créneau libre dans mon agenda.</p>
+  <div class="rv">
+    <div class="box">
+      <h3>1. Vos frais de déplacement</h3>
+      <p>Entrez votre adresse : le calcul se fait depuis Guern.</p>
+      <form id="dep"><label for="adr">Votre adresse</label>
+        <div class="row"><input id="adr" name="adr" autocomplete="street-address" placeholder="ex. 12 rue de la Gare, Pontivy" required><button class="btn y" type="submit">Calculer</button></div>
+      </form>
+      <div class="res" id="res" aria-live="polite"></div>
+    </div>
+    <div class="box cal">
+      <h3>2. Choisissez votre créneau</h3>
+      <ul><li>Un rendez-vous dure environ 1 h à 1 h 30.</li><li>Vous recevez une confirmation par e-mail.</li><li>Au-delà de 20 km, appelez-moi d'abord pour le devis.</li></ul>
+      <a class="btn y" id="book" href="#rdv">Voir mes créneaux libres</a>
+      <p id="booknote" style="margin:12px 0 0;font-size:14px">Ou par téléphone : <b>06 70 27 98 24</b></p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.zone .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.km{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.km li{display:flex;justify-content:space-between;gap:12px;padding:14px 18px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-weight:600}
+.km li b{white-space:nowrap}
+.map{width:100%;height:auto;display:block}
+.leg{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:10px;font-size:14px;font-weight:700}.leg span{display:inline-flex;align-items:center;gap:6px}.leg i{width:14px;height:14px;border-radius:50%;display:inline-block}
+@media(max-width:760px){.zone .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band zone" id="zone"><div class="wrap">
+  <div>
+    <h2>Zone d'intervention</h2>
+    <p class="lead">Je me déplace dans un rayon d'environ 20 km autour de Guern : Malguénac, Le Sourn, Saint-Barthélemy, Melrand, Pluméliau-Bieuzy, Quistinic, Séglien, Pontivy, Saint-Thuriau, Noyal-Pontivy, Cléguérec, Silfiac, Locmalo, Lignol, Bubry, Baud, Saint-Aignan, Sainte-Brigitte et alentours. Le calcul ci-dessus vous donne le prix exact pour votre adresse.</p>
+    <ul class="km"><li>Jusqu'à 10 km de Guern<b>Gratuit</b></li><li>De 10 à 20 km<b>à partir de 5 €</b></li><li>Plus de 20 km<b>sur devis</b></li></ul>
+  </div>
+  <div class="mapwrap"><svg class="map" viewBox="0 0 520 400" role="img" aria-label="Communes autour de Guern : moins de 10 km gratuit, de 10 à 20 km à partir de 5 €, plus de 20 km sur devis"><rect x="0" y="0" width="520" height="400" rx="18" fill="light-dark(#f1f3f6,#16263b)"/>
+    <circle cx="260" cy="195" r="150" fill="var(--sky)" stroke="var(--line)" stroke-width="2"/>
+    <circle cx="260" cy="195" r="75" fill="#f5b30126" stroke="#f5b301" stroke-width="2"/>
+    <circle cx="282" cy="154" r="3.5" fill="currentColor" opacity=".7"/><text x="288" y="158" font-size="11.5" text-anchor="start" fill="currentColor">Malguénac</text><circle cx="320" cy="184" r="3.5" fill="currentColor" opacity=".7"/><text x="326" y="188" font-size="11.5" text-anchor="start" fill="currentColor">Le Sourn</text><circle cx="290" cy="278" r="3.5" fill="currentColor" opacity=".7"/><text x="296" y="282" font-size="11.5" text-anchor="start" fill="currentColor">St-Barthélemy</text><circle cx="251" cy="236" r="3.5" fill="currentColor" opacity=".7"/><text x="245" y="240" font-size="11.5" text-anchor="end" fill="currentColor">Melrand</text><circle cx="283" cy="222" r="3.5" fill="currentColor" opacity=".7"/><text x="289" y="226" font-size="11.5" text-anchor="start" fill="currentColor">Bieuzy</text><circle cx="327" cy="256" r="3.5" fill="currentColor" opacity=".7"/><text x="333" y="260" font-size="11.5" text-anchor="start" fill="currentColor">Pluméliau</text><circle cx="238" cy="300" r="3.5" fill="currentColor" opacity=".7"/><text x="232" y="304" font-size="11.5" text-anchor="end" fill="currentColor">Quistinic</text><circle cx="224" cy="132" r="3.5" fill="currentColor" opacity=".7"/><text x="218" y="136" font-size="11.5" text-anchor="end" fill="currentColor">Séglien</text><circle cx="333" cy="163" r="3.5" fill="currentColor" opacity=".7"/><text x="331" y="151" font-size="11.5" text-anchor="start" fill="currentColor">Pontivy</text><circle cx="341" cy="207" r="3.5" fill="currentColor" opacity=".7"/><text x="347" y="211" font-size="11.5" text-anchor="start" fill="currentColor">St-Thuriau</text><circle cx="376" cy="164" r="3.5" fill="currentColor" opacity=".7"/><text x="382" y="168" font-size="11.5" text-anchor="start" fill="currentColor">Noyal-Pontivy</text><circle cx="273" cy="115" r="3.5" fill="currentColor" opacity=".7"/><text x="279" y="119" font-size="11.5" text-anchor="start" fill="currentColor">Cléguérec</text><circle cx="225" cy="93" r="3.5" fill="currentColor" opacity=".7"/><text x="219" y="97" font-size="11.5" text-anchor="end" fill="currentColor">Silfiac</text><circle cx="202" cy="158" r="3.5" fill="currentColor" opacity=".7"/><text x="196" y="162" font-size="11.5" text-anchor="end" fill="currentColor">Locmalo</text><circle cx="165" cy="197" r="3.5" fill="currentColor" opacity=".7"/><text x="159" y="201" font-size="11.5" text-anchor="end" fill="currentColor">Lignol</text><circle cx="217" cy="251" r="3.5" fill="currentColor" opacity=".7"/><text x="211" y="255" font-size="11.5" text-anchor="end" fill="currentColor">Bubry</text><circle cx="302" cy="324" r="3.5" fill="currentColor" opacity=".7"/><text x="308" y="328" font-size="11.5" text-anchor="start" fill="currentColor">Baud</text><circle cx="301" cy="70" r="3.5" fill="currentColor" opacity=".7"/><text x="307" y="74" font-size="11.5" text-anchor="start" fill="currentColor">St-Aignan</text><circle cx="246" cy="77" r="3.5" fill="currentColor" opacity=".7"/><text x="240" y="81" font-size="11.5" text-anchor="end" fill="currentColor">Ste-Brigitte</text>
+    <circle cx="260" cy="195" r="9" fill="#0f3d6e" stroke="#fff" stroke-width="3"/>
+    <text x="260" y="219" text-anchor="middle" font-size="15" font-weight="800" fill="currentColor">Guern</text>
+    
+    
+  </svg>
+    <div class="leg"><span><i style="background:#f5b301"></i>Moins de 10 km : gratuit</span><span><i style="background:#bcd5f0"></i>10 à 20 km : à partir de 5 €</span><span><i style="background:#c9ced6"></i>Plus de 20 km : sur devis</span></div></div>
+</div></section>
+
+<style>
+.contact{background:var(--navy);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.contact p{color:#d6e4f5}.ci{display:grid;gap:12px}
+.ci a,.ci div{display:block;background:#ffffff14;border:1px solid #ffffff2a;border-radius:14px;padding:14px 18px;text-decoration:none;font-weight:700;overflow-wrap:anywhere}
+.ci small{display:block;font-weight:600;color:#bcd0e8;font-size:14px}
+.ci .gg{background:var(--sun);color:#14202e;border-color:var(--sun)}.ci .gg small{color:#3b3000}
+@media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+  <div>
+    <h2>Un souci avec votre ordinateur&nbsp;?</h2>
+    <p>Appelez-moi ou laissez un message : je vous rappelle rapidement pour fixer un rendez-vous chez vous.</p>
+    <a class="btn y" href="tel:+33670279824">Appeler le 06 70 27 98 24</a>
+  </div>
+  <div class="ci">
+    <a href="tel:+33670279824"><small>Téléphone</small>06 70 27 98 24</a>
+    <a href="mailto:jmdepannage.guern@outlook.fr"><small>E-mail</small>jmdepannage.guern@outlook.fr</a>
+    <div><small>Adresse</small>30 rue de l'Étang, 56310 Guern</div>
+    <a class="gg" href="https://g.page/r/CRTO1g24xSPYECE/review"><small>Déjà client ?</small>Laissez-moi un avis Google ★</a>
+  </div>
+</div></section>
+
+<style>
+.legal{font-size:14px;color:var(--soft);border-top:1px solid var(--line)}
+.legal h2{font-size:20px;margin-bottom:8px;color:var(--ink)}.legal p{margin:0 0 8px;max-width:90ch}
+</style>
+<footer class="band legal" id="mentions"><div class="wrap">
+  <h2>Mentions légales</h2>
+  <p><b>Éditeur :</b> JM Dépannage Informatique — Entreprise individuelle de Jordan Metayer-Hourde, 30 rue de l'Étang, 56310 Guern. Tél. 06 70 27 98 24, jmdepannage.guern@outlook.fr. SIRET 132 471 533 00019 — RCS Lorient — Code NAF 9511Z. TVA non applicable, art. 293 B du CGI. Directeur de la publication : Jordan Metayer-Hourde.</p>
+  <p><b>Hébergeur :</b> GitHub Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis — github.com.</p>
+  <p><b>Médiation de la consommation :</b> en cas de litige, après une réclamation écrite restée sans réponse satisfaisante, vous pourrez saisir gratuitement le médiateur de la consommation. Adhésion en cours : ses coordonnées seront indiquées ici très prochainement.</p>
+  <p><b>Données personnelles :</b> ce site ne dépose aucun cookie et ne collecte aucune donnée. Les informations que vous me transmettez par téléphone ou e-mail servent uniquement à traiter votre demande.</p>
+  <p>© 2026 JM Dépannage Informatique</p>
+</div></footer>
+
+<script>
+{
+const IC={"diag": "<circle cx=\"17\" cy=\"17\" r=\"9\"/><path d=\"M24 24l8 8\"/>", "lent": "<path d=\"M6 26a14 14 0 0 1 28 0\"/><path d=\"M20 26l7-9\"/><circle cx=\"20\" cy=\"26\" r=\"2\"/>", "top": "<path d=\"M20 5l4 9 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1z\"/>", "virus": "<path d=\"M20 5l12 5v9c0 8-5 13-12 16C13 32 8 27 8 19v-9z\"/><path d=\"M15 19l4 4 7-8\"/>", "win": "<rect x=\"7\" y=\"7\" width=\"12\" height=\"12\"/><rect x=\"21\" y=\"7\" width=\"12\" height=\"12\"/><rect x=\"7\" y=\"21\" width=\"12\" height=\"12\"/><rect x=\"21\" y=\"21\" width=\"12\" height=\"12\"/>", "ssd": "<rect x=\"6\" y=\"11\" width=\"28\" height=\"18\" rx=\"3\"/><path d=\"M12 17h10M12 23h6\"/><circle cx=\"28\" cy=\"20\" r=\"2\"/>", "ram": "<rect x=\"5\" y=\"13\" width=\"30\" height=\"12\" rx=\"2\"/><path d=\"M10 17h4v4h-4zM18 17h4v4h-4zM26 17h4v4h-4zM8 25v4M14 25v4M20 25v4M26 25v4M32 25v4\"/>", "box": "<rect x=\"7\" y=\"22\" width=\"26\" height=\"9\" rx=\"3\"/><path d=\"M13 16a10 10 0 0 1 14 0M10 12a15 15 0 0 1 20 0\"/><circle cx=\"13\" cy=\"26.5\" r=\"1.2\"/>", "print": "<path d=\"M12 15V6h16v9\"/><rect x=\"6\" y=\"15\" width=\"28\" height=\"12\" rx=\"3\"/><rect x=\"12\" y=\"23\" width=\"16\" height=\"11\"/>", "data": "<path d=\"M6 11h10l3 3h15v17H6z\"/><path d=\"M14 25l5-5 4 4 3-3 4 4\"/>", "tower": "<rect x=\"12\" y=\"5\" width=\"16\" height=\"30\" rx=\"3\"/><path d=\"M16 11h8M16 16h8\"/><circle cx=\"20\" cy=\"28\" r=\"2\"/>", "cours": "<rect x=\"5\" y=\"8\" width=\"22\" height=\"15\" rx=\"2\"/><path d=\"M12 30h8M16 23v7\"/><circle cx=\"31\" cy=\"15\" r=\"3\"/><path d=\"M26 31c0-4 2-7 5-7s5 3 5 7\"/>"};
+const S=[
+ ["Diagnostic","Je trouve d'où vient la panne. Offert si vous acceptez la réparation.","25 €",0,"diag"],
+ ["Ordinateur lent","Nettoyage, tri du démarrage, suppression des logiciels inutiles.","45 €",0,"lent"],
+ ["Remise en forme complète","Nettoyage, réparation de Windows, vérification virus et disque, réglages.","99 €",1,"top"],
+ ["Suppression de virus","Analyse complète et nettoyage des logiciels indésirables.","60 €",0,"virus"],
+ ["Installation de Windows","Windows propre, pilotes et mises à jour.","50 €",0,"win"],
+ ["Pose d'un SSD","Disque rapide + transfert de vos fichiers. Pièce en plus.","50 €",0,"ssd"],
+ ["Ajout de mémoire, pièce","Mémoire, alimentation, ventilateur… Pièce en plus.","35 €",0,"ram"],
+ ["Box, Wi-Fi","Installation et réglage de votre box internet.","35 €",0,"box"],
+ ["Imprimante","Installation et réglages, impression testée devant vous.","30 €",0,"print"],
+ ["Récupération de données","Photos et documents récupérés quand c'est possible.","50 €",0,"data"],
+ ["Montage PC sur mesure","Pour les joueurs ou le travail. Pièces en plus.","80 €",0,"tower"],
+ ["Cours à domicile","Internet, mails, photos, smartphone : à votre rythme.","25 €/h",0,"cours"]
+];
+
+const BOOKING_URL="https://calendar.app.google/4LHaWNJBhGhAdDHz9"; /* lien de la page de réservation Google Agenda, à coller ici */
+const book=document.getElementById('book');
+if(BOOKING_URL){book.href=BOOKING_URL}else{book.addEventListener('click',e=>{e.preventDefault();document.getElementById('booknote').innerHTML='La réservation en ligne arrive bientôt. En attendant : <b>06 70 27 98 24</b>'})}
+const HOME=[48.0303,-3.0936], ROAD=1.2;
+const km=(a,b)=>{const R=6371,r=x=>x*Math.PI/180,dl=r(b[0]-a[0]),dn=r(b[1]-a[1]);const h=Math.sin(dl/2)**2+Math.cos(r(a[0]))*Math.cos(r(b[0]))*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(h))};
+const eur=v=>v.toFixed(2).replace('.',',')+' €';
+const res=document.getElementById('res');
+const show=(html)=>{res.innerHTML=html;res.classList.add('on')};
+document.getElementById('dep').addEventListener('submit',async e=>{
+  e.preventDefault();const q=document.getElementById('adr').value.trim();if(!q)return;
+  show('Calcul en cours…');
+  try{
+    const r=await fetch('https://api-adresse.data.gouv.fr/search/?limit=1&q='+encodeURIComponent(q));
+    const j=await r.json();const f=j.features&&j.features[0];
+    if(!f){show('Adresse introuvable. Vérifiez-la, ou appelez-moi au <b>06 70 27 98 24</b>.');return}
+    const [lon,lat]=f.geometry.coordinates;const d=Math.round(km(HOME,[lat,lon])*ROAD);
+    const lab=document.createElement('div');lab.textContent=f.properties.label;
+    let out;
+    if(d<=10) out='<div class="big">Gratuit</div>Déplacement offert (environ '+d+' km).';
+    else if(d<=20) out='<div class="big">'+eur(5+0.25*(d-10))+'</div>Frais de déplacement estimés (environ '+d+' km).';
+    else out='<div class="big">Sur devis</div>Vous êtes à environ '+d+' km : appelez-moi au <b>06 70 27 98 24</b> ou écrivez à <b>jmdepannage.guern@outlook.fr</b>, je vous fais un devis.';
+    show(out+'<small>Pour : '+lab.innerHTML+'. Estimation indicative, confirmée au téléphone.</small>');
+  }catch(err){show('Le calcul n\'est pas disponible pour le moment. Appelez-moi au <b>06 70 27 98 24</b>, je vous donne le prix tout de suite.')}
+});
+document.getElementById('svc').innerHTML=S.map(([t,d,p,b,ic])=>`<div class="s${b?' big':''}"><svg class="ic" viewBox="0 0 40 40" aria-hidden="true">${IC[ic]}</svg><h3>${t}</h3><p>${d}</p><div class="pr">${p}</div></div>`).join('');
+}
+</script>
+</body>
+</html>
